@@ -1,5 +1,33 @@
 [
  {
+  "id": "ac3327526c48b478",
+  "title": "Package Consultant-SAP HANA Master Data Governance",
+  "company": "IBM",
+  "location": "Bengaluru (Hybrid)",
+  "mode": "hybrid",
+  "eligibility": "yes",
+  "url": "https://www.linkedin.com/jobs/view/4491603459",
+  "posted": "2026-11-21",
+  "salary": "No salary mentioned",
+  "match": 58,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "LinkedIn alert",
+  "sent_on": "2026-11-22"
+ },
+ {
   "id": "1fdf5b009f4a9997",
   "title": "Myntra Catalog Executive",
   "company": "Naukri Mitra",
