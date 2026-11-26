@@ -1,5 +1,33 @@
 [
  {
+  "id": "3fab368147d5c07f",
+  "title": "Marketplace Consultant – Cross-functional & SAP Integrations",
+  "company": "Knooviq Industries Pvt.Ltd",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=b7e5cf631bd2627b",
+  "posted": "2026-11-26",
+  "salary": "8-12 LPA",
+  "match": 55,
+  "section": "salary",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-11-26"
+ },
+ {
   "id": "b02fd1f341198fb1",
   "title": "Vendor and Procurement Analyst",
   "company": "Jobgether",
