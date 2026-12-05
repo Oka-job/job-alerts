@@ -1,5 +1,33 @@
 [
  {
+  "id": "528600bcca68e842",
+  "title": "Amazon Brand Manager ( US Ecommerce)",
+  "company": "Avssr innovations",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=e3671a62b62c483c",
+  "posted": "2026-12-04",
+  "salary": "10-30 LPA",
+  "match": 55,
+  "section": "salary",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-05"
+ },
+ {
   "id": "18d05b94559e7333",
   "title": "Master Data Specialist",
   "company": "Jobgether",
