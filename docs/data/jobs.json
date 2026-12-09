@@ -1,5 +1,33 @@
 [
  {
+  "id": "132948b6c8a3934c",
+  "title": "Product Catalog and Inventory Organiser",
+  "company": "Steller Electronics Pvt Ltd",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=1717ff42f8cd2fdc",
+  "posted": "2026-12-09",
+  "salary": "No salary mentioned",
+  "match": 66,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-10"
+ },
+ {
   "id": "c34a3418341b3562",
   "title": "Product Launch & PIM Product Owner",
   "company": "HireLane",
