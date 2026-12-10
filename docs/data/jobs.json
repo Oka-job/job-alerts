@@ -1,5 +1,89 @@
 [
  {
+  "id": "0024c289a49c7c55",
+  "title": "Data Steward - Quality Excellence",
+  "company": "Easily apply",
+  "location": "AlphaSense India, Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=c5829ef9adf2c3ba",
+  "posted": "2026-12-10",
+  "salary": "No salary mentioned",
+  "match": 58,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-11"
+ },
+ {
+  "id": "cb784ead0d3a5bcf",
+  "title": "Data Steward - Quality Excellence",
+  "company": "AlphaSense",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=e639c7c98469fc1a",
+  "posted": "2026-12-10",
+  "salary": "No salary mentioned",
+  "match": 58,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-11"
+ },
+ {
+  "id": "6e66e3ddcf812ed1",
+  "title": "Senior Marketplace Manager(E-commerce Head / Vertical Owner)",
+  "company": "Baheri Media",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=665b28c81ac21b30",
+  "posted": "2026-12-10",
+  "salary": "6-14 LPA",
+  "match": 53,
+  "section": "salary",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-11"
+ },
+ {
   "id": "132948b6c8a3934c",
   "title": "Product Catalog and Inventory Organiser",
   "company": "Steller Electronics Pvt Ltd",
