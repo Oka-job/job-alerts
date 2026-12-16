@@ -1,5 +1,56 @@
 [
  {
+  "id": "a6790d89967e6292",
+  "title": "Shopify Product Listing and E-commerce Virtual Assistant",
+  "company": "Jobgether",
+  "location": "India",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://jobs.lever.co/jobgether/8864da74-af74-4b2a-bbcf-b8cf196a2eae",
+  "posted": "2026-12-15",
+  "salary": "No salary mentioned",
+  "match": 60,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": false,
+  "flags": [],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Lever",
+  "sent_on": "2026-12-16"
+ },
+ {
+  "id": "78d79f823279525f",
+  "title": "Sydingo PIM consultant",
+  "company": "Achutha Associates",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=b837e4e0a116dd63",
+  "posted": "2026-12-15",
+  "salary": "No salary mentioned",
+  "match": 66,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-16"
+ },
+ {
   "id": "5f064ba13f5fbff3",
   "title": "Azure PIM- und Stibo-MDM-Spezialist",
   "company": "Brillio",
