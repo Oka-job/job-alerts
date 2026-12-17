@@ -1,5 +1,33 @@
 [
  {
+  "id": "0f16d428b2a2b8e7",
+  "title": "Ecommerce Analyst",
+  "company": "Workafy",
+  "location": "India (Remote)",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://www.linkedin.com/jobs/view/4501860844",
+  "posted": "2026-12-17",
+  "salary": "No salary mentioned",
+  "match": 52,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "LinkedIn alert",
+  "sent_on": "2026-12-17"
+ },
+ {
   "id": "a6790d89967e6292",
   "title": "Shopify Product Listing and E-commerce Virtual Assistant",
   "company": "Jobgether",
