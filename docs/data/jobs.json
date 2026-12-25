@@ -1,5 +1,33 @@
 [
  {
+  "id": "9e7f2858c9145c4a",
+  "title": "Procurement Specialist — IT Hardware (Servers & Workstations)",
+  "company": "RDP Technologies",
+  "location": "Remote",
+  "mode": "remote",
+  "eligibility": "yes",
+  "url": "https://in.indeed.com/viewjob?jk=49d8d985fafa72ed",
+  "posted": "2026-12-24",
+  "salary": "No salary mentioned",
+  "match": 54,
+  "section": "unlisted",
+  "contract": false,
+  "from_alert": true,
+  "flags": [
+   {
+    "level": "info",
+    "text": "from a job-alert email: open the link to confirm work mode, pay and location"
+   }
+  ],
+  "contact": {
+   "emails": [],
+   "phones": [],
+   "linkedin": []
+  },
+  "source": "Indeed alert",
+  "sent_on": "2026-12-25"
+ },
+ {
   "id": "829b3eb95efbba0b",
   "title": "Senior Analyst, Procurement",
   "company": "Jobgether",
